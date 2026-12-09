@@ -1,0 +1,6 @@
+@KhataApi_HostAddress = http://localhost:5074
+
+GET {{KhataApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
