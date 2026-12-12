@@ -9,7 +9,7 @@ public class DealerRepository : IDealerRepository
     {
         _db.Dealers.Add(dealer);
         await _db.SaveChangesAsync();
-        return dealer;
+        return dealer; 
     }
 
     public async Task DeleteAsync(Dealer dealer)

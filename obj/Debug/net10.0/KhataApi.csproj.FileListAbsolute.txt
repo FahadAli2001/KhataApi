@@ -106,6 +106,7 @@
 /Users/Foresight/Documents/DotNetProjects/KhataApi/obj/Debug/net10.0/KhataApi.csproj.CoreCompileInputs.cache
 /Users/Foresight/Documents/DotNetProjects/KhataApi/obj/Debug/net10.0/KhataApi.MvcApplicationPartsAssemblyInfo.cs
 /Users/Foresight/Documents/DotNetProjects/KhataApi/obj/Debug/net10.0/KhataApi.MvcApplicationPartsAssemblyInfo.cache
+/Users/Foresight/Documents/DotNetProjects/KhataApi/obj/Debug/net10.0/KhataApi.sourcelink.json
 /Users/Foresight/Documents/DotNetProjects/KhataApi/obj/Debug/net10.0/rjimswa.dswa.cache.json
 /Users/Foresight/Documents/DotNetProjects/KhataApi/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
 /Users/Foresight/Documents/DotNetProjects/KhataApi/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
