@@ -1,14 +1,15 @@
 using Microsoft.EntityFrameworkCore;
 
-public class AppDbContext   : DbContext
+public class AppDbContext : DbContext
 {
-    public AppDbContext(DbContextOptions<AppDbContext> options):base(options){}
+    public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
     public DbSet<Dealer> Dealers => Set<Dealer>();
     public DbSet<DealerPaymentAccount> DealerPaymentAccounts => Set<DealerPaymentAccount>();
     public DbSet<Product> Products => Set<Product>();
     public DbSet<Bill> Bills => Set<Bill>();
     public DbSet<BillItem> BillItems => Set<BillItem>();
+    public DbSet<Payment> Payments => Set<Payment>();
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.Entity<DealerPaymentAccount>()
@@ -30,6 +31,10 @@ public class AppDbContext   : DbContext
 
         modelBuilder.Entity<BillItem>()
             .Property(i => i.LineTotal)
+            .HasPrecision(18, 2);
+
+        modelBuilder.Entity<Payment>()
+            .Property(p => p.Amount)
             .HasPrecision(18, 2);
     }
 }
