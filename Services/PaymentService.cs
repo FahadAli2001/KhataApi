@@ -27,7 +27,25 @@ public class PaymentService : IPaymentService
         {
             return new PaymentCreateResult{Status= PaymentCreateStatus.DealerNotFound };
         }
-        throw new NotImplementedException();
+                var payment = new Payment
+        {
+            DealerId = dto.DealerId,
+            Amount = dto.Amount,
+            Method = dto.Method,
+            PaymentDate = dto.PaymentDate,
+            Note = dto.Note?.Trim(),
+            CreatedAt = DateTime.UtcNow
+        };
+
+        await _paymentRepo.AddAsync(payment);
+
+
+                return new PaymentCreateResult
+        {
+            Status = PaymentCreateStatus.Success,
+            Payment = ToDto(payment)
+        };
+
     }
 
     public async Task<List<PaymentDto>> GetAllAsync()

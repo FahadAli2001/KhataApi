@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "/Users/Foresight/Documents/DotNetProjects/KhataApi/KhataApi.csproj": {}
+    "F:\\.NetProjects\\KhataApi\\KhataApi.csproj": {}
   },
   "projects": {
-    "/Users/Foresight/Documents/DotNetProjects/KhataApi/KhataApi.csproj": {
+    "F:\\.NetProjects\\KhataApi\\KhataApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/Foresight/Documents/DotNetProjects/KhataApi/KhataApi.csproj",
+        "projectUniqueName": "F:\\.NetProjects\\KhataApi\\KhataApi.csproj",
         "projectName": "KhataApi",
-        "projectPath": "/Users/Foresight/Documents/DotNetProjects/KhataApi/KhataApi.csproj",
-        "packagesPath": "/Users/Foresight/.nuget/packages/",
-        "outputPath": "/Users/Foresight/Documents/DotNetProjects/KhataApi/obj/",
+        "projectPath": "F:\\.NetProjects\\KhataApi\\KhataApi.csproj",
+        "packagesPath": "C:\\Users\\Fahad Ali\\.nuget\\packages\\",
+        "outputPath": "F:\\.NetProjects\\KhataApi\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/Users/Foresight/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\Fahad Ali\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -92,7 +98,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.403/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
