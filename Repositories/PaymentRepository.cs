@@ -25,4 +25,14 @@ public class PaymentRepository : IPaymentRepository
             .AsNoTracking()
             .FirstOrDefaultAsync(p => p.Id == id);
     }
+
+    public async Task<decimal> GetTotalForDealerAsync(int dealerId, DateTime? asOf = null)
+    {
+        var query = _db.Payments.Where(p => p.DealerId == dealerId);
+        if (asOf.HasValue)
+        {
+            query = query.Where(p => p.PaymentDate <= asOf.Value);
+        }
+        return await query.SumAsync(p => (decimal?)p.Amount) ?? 0;
+    }
 }
