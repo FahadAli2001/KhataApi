@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KhataApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d1765842dbd25822be6b3bc99f11a81d510bc81")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+97d45ffdd4bcb88cc6926a8051d6d5b7e6e798ee")]
 [assembly: System.Reflection.AssemblyProductAttribute("KhataApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KhataApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
